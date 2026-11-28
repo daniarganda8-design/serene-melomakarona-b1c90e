@@ -3,10 +3,10 @@
     {
       "round": 6,
       "date": "2026-11-28",
-      "time": "14:30",
+      "time": null,
       "home": "FUTSAL PINTO - GRUPO EGIDO",
       "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-      "score": "14 - 30",
+      "score": null,
       "venue": null,
       "competition": "26738225",
       "group": "28202550",
@@ -37,10 +37,10 @@
     {
       "round": 8,
       "date": "2026-11-28",
-      "time": "11:00",
+      "time": null,
       "home": "ABANTOS FUTBOL SALA",
       "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
-      "score": "11 - 00",
+      "score": null,
       "venue": null,
       "competition": "26738222",
       "group": "28165724",
@@ -88,10 +88,10 @@
     {
       "round": 11,
       "date": "2026-11-28",
-      "time": "17:00",
+      "time": null,
       "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
       "away": "FUTSALA VILLAVERDE 'A'",
-      "score": "17 - 00",
+      "score": null,
       "venue": null,
       "competition": "26738221",
       "group": "26771028",
@@ -299,7 +299,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-11-28T07:56:10.959Z",
+  "updatedAt": "2026-11-28T20:11:14.219Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -312,7 +312,7 @@
       "Masculina Tercera División": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2785,
+        "chars": 2841,
         "seasonValid": true,
         "competition": "26738221",
         "group": "26771028"
@@ -336,7 +336,7 @@
       "Masculina Cadete Autonómica": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2555,
+        "chars": 2596,
         "seasonValid": true,
         "competition": "26738292",
         "group": "26738293"
@@ -352,7 +352,7 @@
       "Masculina Infantil Preferente": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2375,
+        "chars": 2401,
         "seasonValid": true,
         "competition": "26738249",
         "group": "26738251"
@@ -360,7 +360,7 @@
       "Masculina Infantil B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2254,
+        "chars": 2281,
         "seasonValid": true,
         "competition": "26750015",
         "group": "28125503"
@@ -368,7 +368,7 @@
       "Masculina Alevín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2211,
+        "chars": 2282,
         "seasonValid": true,
         "competition": "26750017",
         "group": "28105877"
@@ -376,7 +376,7 @@
       "Masculina Alevín B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2264,
+        "chars": 2278,
         "seasonValid": true,
         "competition": "26750017",
         "group": "27597476"
@@ -384,7 +384,7 @@
       "Masculina Benjamín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2361,
+        "chars": 2401,
         "seasonValid": true,
         "competition": "26738225",
         "group": "28202550"
@@ -400,7 +400,7 @@
       "Femenina Juvenil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2351,
+        "chars": 2372,
         "seasonValid": true,
         "competition": "26750020",
         "group": "28163764"
@@ -408,7 +408,7 @@
       "Femenina Cadete A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2371,
+        "chars": 2417,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165770"
@@ -416,7 +416,7 @@
       "Femenina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2345,
+        "chars": 2391,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165724"
@@ -432,7 +432,7 @@
       "Femenina Alevín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2049,
+        "chars": 2062,
         "seasonValid": true,
         "competition": "26750025",
         "group": "28170761"
