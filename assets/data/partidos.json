@@ -1,108 +1,6 @@
 {
   "upcoming": [
     {
-      "round": 6,
-      "date": "2026-11-28",
-      "time": null,
-      "home": "FUTSAL PINTO - GRUPO EGIDO",
-      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-      "score": null,
-      "venue": null,
-      "competition": "26738225",
-      "group": "28202550",
-      "competitionName": "BENJAMIN INICIACION SALA",
-      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-      "team": "Benjamín A",
-      "section": "Masculina",
-      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738225/grupo/28202550/jornadas",
-      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738225&grupo=28202550&temporada=22&tipojuego=3"
-    },
-    {
-      "round": 8,
-      "date": "2026-11-28",
-      "time": null,
-      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "away": "Descansa",
-      "score": null,
-      "venue": null,
-      "competition": "26738222",
-      "group": "28165770",
-      "competitionName": "CADETE FEMENINO SALA",
-      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "team": "Cadete A",
-      "section": "Femenina",
-      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738222/grupo/28165770/jornadas",
-      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738222&grupo=28165770&temporada=22&tipojuego=3"
-    },
-    {
-      "round": 8,
-      "date": "2026-11-28",
-      "time": null,
-      "home": "ABANTOS FUTBOL SALA",
-      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
-      "score": null,
-      "venue": null,
-      "competition": "26738222",
-      "group": "28165724",
-      "competitionName": "CADETE FEMENINO SALA",
-      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
-      "team": "Cadete B",
-      "section": "Femenina",
-      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738222/grupo/28165724/jornadas",
-      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738222&grupo=28165724&temporada=22&tipojuego=3"
-    },
-    {
-      "round": 7,
-      "date": "2026-11-28",
-      "time": "15:15",
-      "home": "LEGANES F.S. MASDEPORTE 'C'",
-      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-      "score": "15 - 15",
-      "venue": null,
-      "competition": "26738223",
-      "group": "28169452",
-      "competitionName": "INFANTIL FEMENINO SALA",
-      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-      "team": "Infantil A",
-      "section": "Femenina",
-      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738223/grupo/28169452/jornadas",
-      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738223&grupo=28169452&temporada=22&tipojuego=3"
-    },
-    {
-      "round": 11,
-      "date": "2026-11-28",
-      "time": "17:00",
-      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "away": "A.D.ESCURIALENSE",
-      "score": "17 - 00",
-      "venue": null,
-      "competition": "26749998",
-      "group": "26814437",
-      "competitionName": "PRIMERA DIVISION AUTONOMICA JUVENIL SALA",
-      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "team": "Juvenil A",
-      "section": "Masculina",
-      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas",
-      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26749998&grupo=26814437&temporada=22&tipojuego=3"
-    },
-    {
-      "round": 11,
-      "date": "2026-11-28",
-      "time": null,
-      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-      "away": "FUTSALA VILLAVERDE 'A'",
-      "score": null,
-      "venue": null,
-      "competition": "26738221",
-      "group": "26771028",
-      "competitionName": "TERCERA DIVISIÓN DE FÚTBOL SALA",
-      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-      "team": "Tercera División",
-      "section": "Masculina",
-      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738221/grupo/26771028/jornadas",
-      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738221&grupo=26771028&temporada=22&tipojuego=3"
-    },
-    {
       "round": 7,
       "date": "2026-11-29",
       "time": "18:00",
@@ -260,7 +158,37 @@
   "pendingTeams": [
     {
       "section": "Masculina",
+      "team": "Tercera División",
+      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
+    },
+    {
+      "section": "Masculina",
+      "team": "Juvenil A",
+      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
+    },
+    {
+      "section": "Masculina",
+      "team": "Benjamín A",
+      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
+    },
+    {
+      "section": "Masculina",
       "team": "Prebenjamín A",
+      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
+    },
+    {
+      "section": "Femenina",
+      "team": "Cadete A",
+      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
+    },
+    {
+      "section": "Femenina",
+      "team": "Cadete B",
+      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
+    },
+    {
+      "section": "Femenina",
+      "team": "Infantil A",
       "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
     }
   ],
@@ -299,20 +227,20 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-11-28T20:11:14.219Z",
+  "updatedAt": "2026-11-29T07:34:32.682Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
     "sources": 16,
     "fixtures": 15,
     "expectedTeams": 16,
-    "pendingTeams": 1,
+    "pendingTeams": 7,
     "missingTeams": [],
     "teams": {
       "Masculina Tercera División": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2841,
+        "chars": 2837,
         "seasonValid": true,
         "competition": "26738221",
         "group": "26771028"
@@ -320,7 +248,7 @@
       "Masculina Juvenil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2753,
+        "chars": 2766,
         "seasonValid": true,
         "competition": "26749998",
         "group": "26814437"
@@ -328,7 +256,7 @@
       "Masculina Juvenil B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2597,
+        "chars": 2636,
         "seasonValid": true,
         "competition": "26738220",
         "group": "26878012"
@@ -336,7 +264,7 @@
       "Masculina Cadete Autonómica": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2596,
+        "chars": 2609,
         "seasonValid": true,
         "competition": "26738292",
         "group": "26738293"
@@ -344,7 +272,7 @@
       "Masculina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2575,
+        "chars": 2614,
         "seasonValid": true,
         "competition": "26750003",
         "group": "26877982"
@@ -376,7 +304,7 @@
       "Masculina Alevín B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2278,
+        "chars": 2317,
         "seasonValid": true,
         "competition": "26750017",
         "group": "27597476"
@@ -400,7 +328,7 @@
       "Femenina Juvenil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2372,
+        "chars": 2385,
         "seasonValid": true,
         "competition": "26750020",
         "group": "28163764"
@@ -408,7 +336,7 @@
       "Femenina Cadete A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2417,
+        "chars": 2430,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165770"
@@ -416,7 +344,7 @@
       "Femenina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2391,
+        "chars": 2411,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165724"
@@ -424,7 +352,7 @@
       "Femenina Infantil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2189,
+        "chars": 2235,
         "seasonValid": true,
         "competition": "26738223",
         "group": "28169452"
