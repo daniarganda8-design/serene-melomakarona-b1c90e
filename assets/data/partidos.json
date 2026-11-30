@@ -1,12 +1,12 @@
 {
   "upcoming": [
     {
-      "round": 7,
-      "date": "2026-11-29",
-      "time": null,
-      "home": "CLUB DEPORTIVO ELEMENTAL MALVAR 'B'",
-      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "score": null,
+      "round": 8,
+      "date": "2026-12-12",
+      "time": "11:10",
+      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
+      "away": "RIVAS ATLANTIS 'B'",
+      "score": "11 - 10",
       "venue": null,
       "competition": "26750017",
       "group": "28105877",
@@ -18,11 +18,11 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26750017&grupo=28105877&temporada=22&tipojuego=3"
     },
     {
-      "round": 7,
-      "date": "2026-11-29",
+      "round": 8,
+      "date": "2026-12-12",
       "time": null,
-      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-      "away": "LEGANES F.S. MASDEPORTE 'B'",
+      "home": "TORREJON SALA FIVE PLAY- DOMINOS PIZZA",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
       "score": null,
       "venue": null,
       "competition": "26750025",
@@ -35,12 +35,12 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26750025&grupo=28170761&temporada=22&tipojuego=3"
     },
     {
-      "round": 7,
-      "date": "2026-11-29",
-      "time": null,
-      "home": "INTER FUTBOL SALA - JP FINANCIAL 'A'",
-      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
-      "score": null,
+      "round": 8,
+      "date": "2026-12-12",
+      "time": "12:20",
+      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
+      "away": "TORREJON SALA FIVE PLAY 'A'",
+      "score": "12 - 20",
       "venue": null,
       "competition": "26750017",
       "group": "27597476",
@@ -52,11 +52,45 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26750017&grupo=27597476&temporada=22&tipojuego=3"
     },
     {
+      "round": 7,
+      "date": "2026-12-12",
+      "time": "10:00",
+      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+      "away": "C.D. LOPE DE VEGA",
+      "score": "10 - 00",
+      "venue": null,
+      "competition": "26738225",
+      "group": "28202550",
+      "competitionName": "BENJAMIN INICIACION SALA",
+      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+      "team": "Benjamín A",
+      "section": "Masculina",
+      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738225/grupo/28202550/jornadas",
+      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738225&grupo=28202550&temporada=22&tipojuego=3"
+    },
+    {
       "round": 9,
-      "date": "2026-11-29",
+      "date": "2026-12-12",
       "time": null,
-      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "away": "A.D. ESCURIALENSE",
+      "home": "C.D.E. FUENLABRADA FUTBOL SALA - BLANCO",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
+      "score": null,
+      "venue": null,
+      "competition": "26738222",
+      "group": "28165770",
+      "competitionName": "CADETE FEMENINO SALA",
+      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
+      "team": "Cadete A",
+      "section": "Femenina",
+      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738222/grupo/28165770/jornadas",
+      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738222&grupo=28165770&temporada=22&tipojuego=3"
+    },
+    {
+      "round": 10,
+      "date": "2026-12-12",
+      "time": null,
+      "home": "C.D.E. EL VALLE 'A'",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
       "score": null,
       "venue": null,
       "competition": "26738292",
@@ -69,11 +103,11 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738292&grupo=26738293&temporada=22&tipojuego=3"
     },
     {
-      "round": 9,
-      "date": "2026-11-29",
+      "round": 10,
+      "date": "2026-12-12",
       "time": null,
-      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
-      "away": "C.D.E. EL VALLE 'B'",
+      "home": "RIVAS ATLANTIS 'A'",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
       "score": null,
       "venue": null,
       "competition": "26750003",
@@ -86,11 +120,11 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26750003&grupo=26877982&temporada=22&tipojuego=3"
     },
     {
-      "round": 7,
-      "date": "2026-11-29",
+      "round": 8,
+      "date": "2026-12-12",
       "time": null,
-      "home": "ESCUELA TORREJON JUNCAL F.S. 'B'",
-      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
+      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
+      "away": "Descansa",
       "score": null,
       "venue": null,
       "competition": "26750015",
@@ -103,11 +137,11 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26750015&grupo=28125503&temporada=22&tipojuego=3"
     },
     {
-      "round": 9,
-      "date": "2026-11-29",
+      "round": 10,
+      "date": "2026-12-12",
       "time": null,
-      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "away": "C.D.E. ALARO DEPORTIVA",
+      "home": "C.D.E. MEJORSALA",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
       "score": null,
       "venue": null,
       "competition": "26738249",
@@ -120,12 +154,29 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738249&grupo=26738251&temporada=22&tipojuego=3"
     },
     {
-      "round": 8,
-      "date": "2026-11-29",
-      "time": "20:00",
-      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINANCE",
-      "away": "C.D.E. SPORT SALA 12 (FS)",
-      "score": "20 - 00",
+      "round": 12,
+      "date": "2026-12-12",
+      "time": null,
+      "home": "C.D. LOPE DE VEGA 'A'",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
+      "score": null,
+      "venue": null,
+      "competition": "26749998",
+      "group": "26814437",
+      "competitionName": "PRIMERA DIVISION AUTONOMICA JUVENIL SALA",
+      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
+      "team": "Juvenil A",
+      "section": "Masculina",
+      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas",
+      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26749998&grupo=26814437&temporada=22&tipojuego=3"
+    },
+    {
+      "round": 9,
+      "date": "2026-12-12",
+      "time": null,
+      "home": "C.D. FUTSI ATLETICO NAVALCARNERO - FROZEN",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINANCE",
+      "score": null,
       "venue": null,
       "competition": "26750020",
       "group": "28163764",
@@ -137,12 +188,12 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26750020&grupo=28163764&temporada=22&tipojuego=3"
     },
     {
-      "round": 8,
-      "date": "2026-11-29",
-      "time": null,
-      "home": "INTER FUTBOL SALA - JP FINANCIAL 'C'",
-      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
-      "score": null,
+      "round": 9,
+      "date": "2026-12-12",
+      "time": "19:00",
+      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
+      "away": "C.D.B. MORALZARZAL FUTSAL - TALLERES LOMILLOS BERROCOSA 'A'",
+      "score": "19 - 00",
       "venue": null,
       "competition": "26738220",
       "group": "26878012",
@@ -152,43 +203,64 @@
       "section": "Masculina",
       "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738220/grupo/26878012/jornadas",
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738220&grupo=26878012&temporada=22&tipojuego=3"
+    },
+    {
+      "round": 9,
+      "date": "2026-12-13",
+      "time": "18:15",
+      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
+      "away": "C.D. EDUCA & PLAY",
+      "score": "18 - 15",
+      "venue": null,
+      "competition": "26738222",
+      "group": "28165724",
+      "competitionName": "CADETE FEMENINO SALA",
+      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'B'",
+      "team": "Cadete B",
+      "section": "Femenina",
+      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738222/grupo/28165724/jornadas",
+      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738222&grupo=28165724&temporada=22&tipojuego=3"
+    },
+    {
+      "round": 8,
+      "date": "2026-12-13",
+      "time": "17:00",
+      "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+      "away": "AD ALCORCON FSF 'B'",
+      "score": "17 - 00",
+      "venue": null,
+      "competition": "26738223",
+      "group": "28169452",
+      "competitionName": "INFANTIL FEMENINO SALA",
+      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+      "team": "Infantil A",
+      "section": "Femenina",
+      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738223/grupo/28169452/jornadas",
+      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738223&grupo=28169452&temporada=22&tipojuego=3"
+    },
+    {
+      "round": 12,
+      "date": "2026-12-13",
+      "time": "19:20",
+      "home": "A.D. OBISPO PERELLO 'A'",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+      "score": "19 - 20",
+      "venue": null,
+      "competition": "26738221",
+      "group": "26771028",
+      "competitionName": "TERCERA DIVISIÓN DE FÚTBOL SALA",
+      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+      "team": "Tercera División",
+      "section": "Masculina",
+      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738221/grupo/26771028/jornadas",
+      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738221&grupo=26771028&temporada=22&tipojuego=3"
     }
   ],
   "results": [],
   "pendingTeams": [
     {
       "section": "Masculina",
-      "team": "Tercera División",
-      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
-    },
-    {
-      "section": "Masculina",
-      "team": "Juvenil A",
-      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
-    },
-    {
-      "section": "Masculina",
-      "team": "Benjamín A",
-      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
-    },
-    {
-      "section": "Masculina",
       "team": "Prebenjamín A",
-      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
-    },
-    {
-      "section": "Femenina",
-      "team": "Cadete A",
-      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
-    },
-    {
-      "section": "Femenina",
-      "team": "Cadete B",
-      "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
-    },
-    {
-      "section": "Femenina",
-      "team": "Infantil A",
       "reason": "La categoría está localizada, pero la próxima jornada todavía no está publicada."
     }
   ],
@@ -227,20 +299,20 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-11-29T20:37:44.004Z",
+  "updatedAt": "2026-11-30T08:31:38.992Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
     "sources": 16,
     "fixtures": 15,
     "expectedTeams": 16,
-    "pendingTeams": 7,
+    "pendingTeams": 1,
     "missingTeams": [],
     "teams": {
       "Masculina Tercera División": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2981,
+        "chars": 2760,
         "seasonValid": true,
         "competition": "26738221",
         "group": "26771028"
@@ -248,7 +320,7 @@
       "Masculina Juvenil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 3027,
+        "chars": 2808,
         "seasonValid": true,
         "competition": "26749998",
         "group": "26814437"
@@ -256,7 +328,7 @@
       "Masculina Juvenil B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2797,
+        "chars": 2629,
         "seasonValid": true,
         "competition": "26738220",
         "group": "26878012"
@@ -264,7 +336,7 @@
       "Masculina Cadete Autonómica": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2713,
+        "chars": 2554,
         "seasonValid": true,
         "competition": "26738292",
         "group": "26738293"
@@ -272,7 +344,7 @@
       "Masculina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2737,
+        "chars": 2503,
         "seasonValid": true,
         "competition": "26750003",
         "group": "26877982"
@@ -280,7 +352,7 @@
       "Masculina Infantil Preferente": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2716,
+        "chars": 2540,
         "seasonValid": true,
         "competition": "26738249",
         "group": "26738251"
@@ -288,7 +360,7 @@
       "Masculina Infantil B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2386,
+        "chars": 2318,
         "seasonValid": true,
         "competition": "26750015",
         "group": "28125503"
@@ -296,7 +368,7 @@
       "Masculina Alevín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2367,
+        "chars": 2208,
         "seasonValid": true,
         "competition": "26750017",
         "group": "28105877"
@@ -304,7 +376,7 @@
       "Masculina Alevín B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2359,
+        "chars": 2156,
         "seasonValid": true,
         "competition": "26750017",
         "group": "27597476"
@@ -312,7 +384,7 @@
       "Masculina Benjamín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2435,
+        "chars": 2215,
         "seasonValid": true,
         "competition": "26738225",
         "group": "28202550"
@@ -328,7 +400,7 @@
       "Femenina Juvenil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2536,
+        "chars": 2371,
         "seasonValid": true,
         "competition": "26750020",
         "group": "28163764"
@@ -336,7 +408,7 @@
       "Femenina Cadete A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2470,
+        "chars": 2202,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165770"
@@ -344,7 +416,7 @@
       "Femenina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2456,
+        "chars": 2350,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165724"
@@ -352,7 +424,7 @@
       "Femenina Infantil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2309,
+        "chars": 2114,
         "seasonValid": true,
         "competition": "26738223",
         "group": "28169452"
@@ -360,7 +432,7 @@
       "Femenina Alevín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2206,
+        "chars": 2061,
         "seasonValid": true,
         "competition": "26750025",
         "group": "28170761"
