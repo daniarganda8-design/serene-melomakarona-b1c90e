@@ -156,10 +156,10 @@
     {
       "round": 12,
       "date": "2026-12-12",
-      "time": null,
+      "time": "17:00",
       "home": "C.D. LOPE DE VEGA 'A'",
       "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "score": null,
+      "score": "17 - 00",
       "venue": null,
       "competition": "26749998",
       "group": "26814437",
@@ -299,7 +299,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-12-01T02:15:50.723Z",
+  "updatedAt": "2026-12-02T02:43:12.804Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -312,7 +312,7 @@
       "Masculina Tercera División": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2760,
+        "chars": 2747,
         "seasonValid": true,
         "competition": "26738221",
         "group": "26771028"
@@ -320,7 +320,7 @@
       "Masculina Juvenil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2808,
+        "chars": 2795,
         "seasonValid": true,
         "competition": "26749998",
         "group": "26814437"
@@ -336,7 +336,7 @@
       "Masculina Cadete Autonómica": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2554,
+        "chars": 2541,
         "seasonValid": true,
         "competition": "26738292",
         "group": "26738293"
@@ -416,7 +416,7 @@
       "Femenina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2350,
+        "chars": 2337,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165724"
@@ -424,7 +424,7 @@
       "Femenina Infantil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2114,
+        "chars": 2101,
         "seasonValid": true,
         "competition": "26738223",
         "group": "28169452"
@@ -432,7 +432,7 @@
       "Femenina Alevín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2061,
+        "chars": 2048,
         "seasonValid": true,
         "competition": "26750025",
         "group": "28170761"
