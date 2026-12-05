@@ -86,23 +86,6 @@
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738222&grupo=28165770&temporada=22&tipojuego=3"
     },
     {
-      "round": 10,
-      "date": "2026-12-12",
-      "time": null,
-      "home": "C.D.E. EL VALLE 'A'",
-      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "score": null,
-      "venue": null,
-      "competition": "26738292",
-      "group": "26738293",
-      "competitionName": "PRIMERA DIVISION AUTONOMICA CADETE SALA",
-      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
-      "team": "Cadete Autonómica",
-      "section": "Masculina",
-      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738292/grupo/26738293/jornadas",
-      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738292&grupo=26738293&temporada=22&tipojuego=3"
-    },
-    {
       "round": 8,
       "date": "2026-12-12",
       "time": null,
@@ -186,6 +169,23 @@
       "section": "Masculina",
       "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738220/grupo/26878012/jornadas",
       "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738220&grupo=26878012&temporada=22&tipojuego=3"
+    },
+    {
+      "round": 10,
+      "date": "2026-12-13",
+      "time": "10:00",
+      "home": "C.D.E. EL VALLE 'A'",
+      "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
+      "score": "10 - 00",
+      "venue": null,
+      "competition": "26738292",
+      "group": "26738293",
+      "competitionName": "PRIMERA DIVISION AUTONOMICA CADETE SALA",
+      "officialTeamName": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
+      "team": "Cadete Autonómica",
+      "section": "Masculina",
+      "sourceUrl": "https://www.elbalondemadrid.es/competicion/26738292/grupo/26738293/jornadas",
+      "rffmUrl": "https://www.rffm.es/competicion/calendario?competicion=26738292&grupo=26738293&temporada=22&tipojuego=3"
     },
     {
       "round": 10,
@@ -299,7 +299,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-12-04T20:57:21.542Z",
+  "updatedAt": "2026-12-05T07:54:49.563Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -336,7 +336,7 @@
       "Masculina Cadete Autonómica": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2513,
+        "chars": 2487,
         "seasonValid": true,
         "competition": "26738292",
         "group": "26738293"
@@ -344,7 +344,7 @@
       "Masculina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2468,
+        "chars": 2453,
         "seasonValid": true,
         "competition": "26750003",
         "group": "26877982"
@@ -368,7 +368,7 @@
       "Masculina Alevín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2212,
+        "chars": 2186,
         "seasonValid": true,
         "competition": "26750017",
         "group": "28105877"
@@ -416,7 +416,7 @@
       "Femenina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2302,
+        "chars": 2263,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165724"
@@ -432,7 +432,7 @@
       "Femenina Alevín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2035,
+        "chars": 1996,
         "seasonValid": true,
         "competition": "26750025",
         "group": "28170761"
