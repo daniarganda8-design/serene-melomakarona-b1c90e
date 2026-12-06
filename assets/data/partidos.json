@@ -139,10 +139,10 @@
     {
       "round": 9,
       "date": "2026-12-12",
-      "time": null,
+      "time": "20:00",
       "home": "C.D. FUTSI ATLETICO NAVALCARNERO - FROZEN",
       "away": "CD RIVAS FUTSAL - YOUFIRST SMART FINANCE",
-      "score": null,
+      "score": "20 - 00",
       "venue": null,
       "competition": "26750020",
       "group": "28163764",
@@ -299,7 +299,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-12-05T20:35:28.632Z",
+  "updatedAt": "2026-12-06T07:41:14.293Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -400,7 +400,7 @@
       "Femenina Juvenil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2315,
+        "chars": 2302,
         "seasonValid": true,
         "competition": "26750020",
         "group": "28163764"
