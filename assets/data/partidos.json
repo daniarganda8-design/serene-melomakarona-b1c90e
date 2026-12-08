@@ -299,7 +299,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-12-07T08:21:55.957Z",
+  "updatedAt": "2026-12-08T02:07:25.090Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -416,7 +416,7 @@
       "Femenina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2263,
+        "chars": 2258,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165724"
