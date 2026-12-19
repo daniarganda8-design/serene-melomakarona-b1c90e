@@ -299,7 +299,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-12-19T05:20:22.800Z",
+  "updatedAt": "2026-12-19T12:18:29.567Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -336,7 +336,7 @@
       "Masculina Cadete Autonómica": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2536,
+        "chars": 2565,
         "seasonValid": true,
         "competition": "26738292",
         "group": "26738293"
@@ -352,7 +352,7 @@
       "Masculina Infantil Preferente": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2343,
+        "chars": 2424,
         "seasonValid": true,
         "competition": "26738249",
         "group": "26738251"
@@ -368,7 +368,7 @@
       "Masculina Alevín A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2230,
+        "chars": 2314,
         "seasonValid": true,
         "competition": "26750017",
         "group": "28105877"
@@ -376,7 +376,7 @@
       "Masculina Alevín B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2272,
+        "chars": 2321,
         "seasonValid": true,
         "competition": "26750017",
         "group": "27597476"
@@ -416,7 +416,7 @@
       "Femenina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2234,
+        "chars": 2303,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165724"
