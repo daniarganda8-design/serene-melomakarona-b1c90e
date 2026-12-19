@@ -71,10 +71,10 @@
     {
       "round": 11,
       "date": "2026-12-19",
-      "time": "11:10",
+      "time": null,
       "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE 'A'",
       "away": "CLUB ARGANDA FUTSAL 'B'",
-      "score": "11 - 10",
+      "score": null,
       "venue": null,
       "competition": "26738249",
       "group": "26738251",
@@ -105,10 +105,10 @@
     {
       "round": 13,
       "date": "2026-12-19",
-      "time": "18:00",
+      "time": null,
       "home": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
       "away": "C.D. LA VILLA MOSTOLES 'A'",
-      "score": "18 - 00",
+      "score": null,
       "venue": null,
       "competition": "26738221",
       "group": "26771028",
@@ -299,7 +299,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-12-19T17:13:41.875Z",
+  "updatedAt": "2026-12-19T21:25:21.352Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -312,7 +312,7 @@
       "Masculina Tercera División": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2666,
+        "chars": 2795,
         "seasonValid": true,
         "competition": "26738221",
         "group": "26771028"
@@ -320,7 +320,7 @@
       "Masculina Juvenil A": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2764,
+        "chars": 2777,
         "seasonValid": true,
         "competition": "26749998",
         "group": "26814437"
@@ -328,7 +328,7 @@
       "Masculina Juvenil B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2635,
+        "chars": 2661,
         "seasonValid": true,
         "competition": "26738220",
         "group": "26878012"
@@ -336,7 +336,7 @@
       "Masculina Cadete Autonómica": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2565,
+        "chars": 2598,
         "seasonValid": true,
         "competition": "26738292",
         "group": "26738293"
@@ -352,7 +352,7 @@
       "Masculina Infantil Preferente": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2424,
+        "chars": 2437,
         "seasonValid": true,
         "competition": "26738249",
         "group": "26738251"
@@ -360,7 +360,7 @@
       "Masculina Infantil B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2245,
+        "chars": 2271,
         "seasonValid": true,
         "competition": "26750015",
         "group": "28125503"
@@ -376,7 +376,7 @@
       "Masculina Alevín B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2339,
+        "chars": 2326,
         "seasonValid": true,
         "competition": "26750017",
         "group": "27597476"
@@ -416,7 +416,7 @@
       "Femenina Cadete B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2303,
+        "chars": 2338,
         "seasonValid": true,
         "competition": "26738222",
         "group": "28165724"
