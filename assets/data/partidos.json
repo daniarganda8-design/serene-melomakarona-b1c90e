@@ -251,7 +251,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-12-21T05:47:17.855Z",
+  "updatedAt": "2026-12-21T15:32:24.370Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -264,7 +264,7 @@
       "Masculina Tercera División": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2777,
+        "chars": 2775,
         "seasonValid": true,
         "competition": "26738221",
         "group": "26771028"
