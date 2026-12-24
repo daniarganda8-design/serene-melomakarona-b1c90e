@@ -251,7 +251,7 @@
     "Femenina|Infantil A",
     "Femenina|Alevín A"
   ],
-  "updatedAt": "2026-12-23T23:02:36.729Z",
+  "updatedAt": "2026-12-24T06:13:28.396Z",
   "source": "Calendarios públicos RFFM",
   "diagnostics": {
     "scraper": "playwright-cloudflare-v3",
@@ -280,7 +280,7 @@
       "Masculina Juvenil B": {
         "mode": "rendered-dom",
         "fixtures": 1,
-        "chars": 2621,
+        "chars": 2611,
         "seasonValid": true,
         "competition": "26738220",
         "group": "26878012"
